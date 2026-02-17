@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/UIApp/">
+    <Project Path="UIApp/SSMS/SSMS.csproj" />
+  </Folder>
+</Solution>
